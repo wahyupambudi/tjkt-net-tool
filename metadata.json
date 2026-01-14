@@ -1,0 +1,5 @@
+{
+  "name": "TJKT Hacker Subnet Calc",
+  "description": "A terminal-themed IP Subnet Calculator designed for TJKT students to learn network subnetting with automated calculations and AI-powered explanations.",
+  "requestFramePermissions": []
+}
